@@ -35,6 +35,7 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons:
   flutter_launcher_icons:
+  flutter_spinkit:
   flutter_rfid_uhf_sts:
   barcode_scan2:
   image_picker:

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'screens/home_screen.dart';
+import 'package:assetsyncpro/screens/splash_screen.dart';
+import 'package:assetsyncpro/screens/home_screen.dart';
 import 'package:assetsyncpro/screens/functions/rfid_reader_screen.dart';
 import 'package:assetsyncpro/screens/functions/barcode_scanner_screen.dart';
 import 'package:assetsyncpro/screens/functions/asset_capture_screen.dart';
@@ -31,7 +32,7 @@ class AssetSyncProApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      home: const HomeScreen(),
+      home: const SplashScreen(), // Set the splash screen as the initial screen
       routes: {
         '/rfid': (context) => const RFIDReaderScreen(),
         '/barcode': (context) => const BarcodeScannerScreen(),
