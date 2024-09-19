@@ -41,3 +41,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+
+#
+manage_branches.sh
+manage_branches_2.sh
+create_branches.sh
